@@ -181,7 +181,7 @@ const sidebarProps = {
   navSecondary: [
     { title: 'Settings', url: '/dashboard/preferences', icon: SettingsIcon },
   ],
-  logoText: 'ACS Tracking',
+  logoText: 'Izen Starter',
   logoHref: '/dashboard',
   onLogout: () => {
     console.log('Logout clicked');
